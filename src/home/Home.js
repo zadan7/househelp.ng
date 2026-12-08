@@ -1,111 +1,150 @@
 import React from "react";
-import reactDom from "react-dom";
-import downarrow from "../imgs/down-arrow.png";
-import homestyle from "./home.css";
-import Login from "./Login";
-import Signup from "./Signup";
-import Header from "../Header";
-import Dashboard from "../dashboard/dashboard";
-import {Request,Fulltime,Partime} from "../request/Request";
-import { CSSTransition } from 'react-transition-group';
+import "./home.css";
 
+const androidApk = "/application-df3c73b0-b6ef-485c-9626-795b48f8a7f3.apk";
 
+function Home() {
+  return (
+    <main className="landing-page">
+      <section className="landing-hero">
+        <div className="landing-hero-copy">
+          <p className="landing-kicker">A hand in the home. A step forward at work.</p>
+          <h1>
+            Good help makes room for <em>more.</em>
+          </h1>
+          <p className="landing-intro">
+            Househelp.ng brings households and househelps together, making it
+            easier to find support at home or take the next step toward work.
+          </p>
+          <div className="landing-actions">
+            <a className="landing-button landing-button-primary" href="/request">
+              Find help for your home <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a className="landing-button landing-button-secondary" href="/Signup">
+              Find househelp work
+            </a>
+          </div>
+          <div className="landing-download-note">
+            <span className="landing-download-symbol" aria-hidden="true">
+              &#8595;
+            </span>
+            <div>
+              <strong>Take Househelp.ng with you</strong>
+              <span>Android app available as a direct download</span>
+            </div>
+            <a href={androidApk} download>
+              Get the app
+            </a>
+          </div>
+        </div>
 
-
-class Home extends React.Component {
-  constructor(){
-
-    super()
-    this.state ={
-      style:homestyle
-    }
-    
-  
-    
-  }
-  componentDidMount(){
-    var logologo= document.querySelector("#logo-logo");
-    logologo.style.display="Block";
- 
-  }
-  
-    render(){
-      return (
-        <div className="Home container" style={this.state.style} >
-           <CSSTransition
-           timeout={500}
-          transitionname="carousel"
-          transitionappear="true"
-          >
-            
-          
-        
-            
-            <div id="container" >
-                  <h1>Welcome ! jkjkjksjkjksjkd</h1>
-                <button id="btn-1" onClick={renderSignup}>Register As a Househelp</button>
-                  {/* <hr style={{width: "65%", marginLeft: "auto" , marginRight: "auto" ,marginBottom:"5%",color:"eee"}}></hr> */}
-                  <p style={{fontsize: "1.5em"}}>Or</p>
-                  <button id="btn-2" onClick={renderLogin}>Login</button>
-                 {/* <hr style={{width: "65%", marginLeft: "auto", marginRight: "auto",marginBottom:"5%" }}></hr> */}
-                 <p style={{fontSize: "1em" }}>Click to Order Househelp </p>
-                 <p style={{textalign: "center"}}><img src={downarrow} style={{width: "30px", height: "auto"}} ></img> </p>
-                 
-                 <button id="btn-3"onClick={renderRequest}>Order Househelp Now</button>
-                 
-  
-  
+        <div className="landing-visual" aria-label="Househelp.ng app preview">
+          <div className="landing-visual-topline">
+            <span>HOUSEHELP.NG</span>
+            <span className="landing-visual-status">
+              <i aria-hidden="true" /> Made for everyday life
+            </span>
+          </div>
+          <div className="landing-app-preview">
+            <div className="landing-preview-brand">
+              <img src="/android-chrome-192x192.png" alt="" />
+              <div>
+                <strong>Househelp.ng</strong>
+                <span>Support starts here.</span>
               </div>
-  
-            
-              </CSSTransition>
-  
-       </div>
-      );
-    }
+            </div>
+            <p className="landing-preview-heading">What brings you here?</p>
+            <a className="landing-preview-row" href="/request">
+              <span>01</span>
+              <strong>I need help at home</strong>
+              <b aria-hidden="true">&#8599;</b>
+            </a>
+            <a className="landing-preview-row" href="/Signup">
+              <span>02</span>
+              <strong>I am looking for work</strong>
+              <b aria-hidden="true">&#8599;</b>
+            </a>
+            <div className="landing-preview-footer">
+              <span>Home help, made human.</span>
+              <span>NG</span>
+            </div>
+          </div>
+          <p className="landing-visual-caption">
+            One place for home support and new opportunities.
+          </p>
+        </div>
+      </section>
 
-   
-  }
-  
-  function renderSignup(){
-  //       reactDom.render(
-  //     <React.StrictMode>
-  //   <Header />
-  //   <Signup />
-  // </React.StrictMode>,document.querySelector("#root")
-  //   )
-    window.location.href="/Signup";
-  }
+      <section className="landing-steps" id="how-it-works">
+        <div className="landing-section-heading">
+          <p className="landing-kicker">A clearer way to get started</p>
+          <h2>Start with what you need.</h2>
+        </div>
+        <div className="landing-step-list">
+          <article className="landing-step">
+            <span className="landing-step-number">01</span>
+            <h3>Choose your path</h3>
+            <p>Request home help or create a profile to look for work.</p>
+          </article>
+          <article className="landing-step">
+            <span className="landing-step-number">02</span>
+            <h3>Share the details</h3>
+            <p>Tell us what kind of support or opportunity you are looking for.</p>
+          </article>
+          <article className="landing-step">
+            <span className="landing-step-number">03</span>
+            <h3>Take the next step</h3>
+            <p>Continue through Househelp.ng on the web or Android app.</p>
+          </article>
+        </div>
+      </section>
 
-  function renderLogin(){
-    reactDom.render(
-      <React.StrictMode>
-    <Header />
-    <Login function={renderSignup}/>
-  </React.StrictMode>,document.querySelector("#root")
-    )
-  }
+      <section className="landing-audiences" id="get-started">
+        <div className="landing-audience landing-audience-home">
+          <p className="landing-kicker">For households</p>
+          <h2>More time for the things that matter.</h2>
+          <p>
+            Tell us what kind of help your home needs and start a request online.
+          </p>
+          <a className="landing-text-link" href="/request">
+            Request househelp <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+        <div className="landing-audience landing-audience-work">
+          <p className="landing-kicker">For househelps</p>
+          <h2>Put your skills to work.</h2>
+          <p>
+            Create a profile and find a place to begin your next opportunity.
+          </p>
+          <a className="landing-text-link" href="/Signup">
+            Register for work <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+      </section>
 
-  function renderRequest(){
-    reactDom.render(
-      <div>
-        <Header />
-        <Request />
-      </div>
-      
-     
-  ,document.querySelector("#root")
-    )
-  }
+      <section className="landing-app-cta" id="download">
+        <div>
+          <p className="landing-kicker">Househelp.ng for Android</p>
+          <h2>Good things start with a little help.</h2>
+          <p>Download the app and get started from your phone.</p>
+        </div>
+        <a className="landing-button landing-button-light" href={androidApk} download>
+          Download the Android app <span aria-hidden="true">&#8595;</span>
+        </a>
+      </section>
 
+      <footer className="landing-footer">
+        <a className="landing-footer-brand" href="/">
+          <img src="/android-chrome-192x192.png" alt="" />
+          <span>Househelp.ng</span>
+        </a>
+        <p>Connecting homes and people ready to help.</p>
+        <span className="landing-copyright">
+          &#169; {new Date().getFullYear()} Househelp.ng
+        </span>
+      </footer>
+    </main>
+  );
+}
 
-
-  function renderDashboard(Props){
-    reactDom.render(
-      <React.StrictMode>
-    <Header />
-    <Dashboard />
-  </React.StrictMode>,document.querySelector("#root")
-    )
-  }
-  export default Home;
+export default Home;

@@ -22,10 +22,10 @@ const firebaseConfig = {
   appId: "1:354870677540:web:718bf40b9ec96b6840c8b1",
   measurementId: "G-SLELK741QB",
 };
+    // const app = initializeApp(firebaseConfig);
 
 function Signup() {
   useEffect(() => {
-    const app = initializeApp(firebaseConfig);
     const db = getDatabase();
     var arrayofemails = [];
     var logologo = document.querySelector("#logo-logo");

@@ -1,42 +1,27 @@
-import house from "./imgs/logo.png";
-import logo from "./imgs/house.png";
-import Home from "./home/Home";
 import React from "react";
-import reactDom from "react-dom";
-import headStyle from "./header.css";
+import "./header.css";
+
+const androidApk = "/application-df3c73b0-b6ef-485c-9626-795b48f8a7f3.apk";
 
 function Header() {
   return (
-    <div className="Header14" style={{ headStyle }}>
-      <div id="header14">
-        <div id="divdivdiv">
-          <img onClick={renderHome} src={logo}></img>
-        </div>
-      </div>
-
-      <div
-        id="logo-logo"
-        onClick={renderHome}
-        style={{
-          width: "150px",
-          height: "auto",
-          marginLeft: "auto",
-          marginRight: "auto",
-        }}
-      >
-        <img src={house} width="100%" height="auto"></img>
-      </div>
-    </div>
-  );
-}
-
-function renderHome() {
-  reactDom.render(
-    <React.StrictMode>
-      <Header />
-      <Home />
-    </React.StrictMode>,
-    document.querySelector("#root")
+    <header className="site-header">
+      <a className="site-brand" href="/" aria-label="Househelp.ng home">
+        <img src="/android-chrome-192x192.png" alt="" />
+        <span>
+          Househelp<span className="site-brand-dot">.ng</span>
+        </span>
+      </a>
+      <span id="logo-logo" className="site-legacy-logo" aria-hidden="true" />
+      <nav className="site-nav" aria-label="Main navigation">
+        <a href="/request">Find help</a>
+        <a href="/Signup">Find work</a>
+        <a href="/Login">Log in</a>
+        <a className="site-nav-download" href={androidApk} download>
+          Get the app <span aria-hidden="true">&#8595;</span>
+        </a>
+      </nav>
+    </header>
   );
 }
 
