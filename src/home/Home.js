@@ -1,7 +1,7 @@
 import React from "react";
 import "./home.css";
 
-const androidApk = "/application-df3c73b0-b6ef-485c-9626-795b48f8a7f3.apk";
+const androidApk = "https://expo.dev/artifacts/eas/qYgC-PRM0w8WLm4tpCNb7zRvp6IDUGDx4ewFtmNRkSc.apk";
 
 function Home() {
   return (
@@ -32,7 +32,7 @@ function Home() {
               <strong>Take Househelp.ng with you</strong>
               <span>Android app available as a direct download</span>
             </div>
-            <a href={androidApk} download>
+            <a href= "https://expo.dev/artifacts/eas/qYgC-PRM0w8WLm4tpCNb7zRvp6IDUGDx4ewFtmNRkSc.apk" download>
               Get the app
             </a>
           </div>
