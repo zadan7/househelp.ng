@@ -1,8 +1,8 @@
 import React from "react";
-import styles from "./customer.css";
-import apartstyle from "./apartment.css";
+import "./customer.css";
+import "./apartment.css";
 import Header from "../../Header";
-import reactDom from "react-dom";
+import reactDom from "../../rootRenderer";
 import leftarrow from "../../imgs/g_left.png";
 import { Partime, Request } from "../Request";
 import house from "../../imgs/logo.png";
@@ -58,7 +58,7 @@ function Customer() {
   };
 
   return (
-    <div style={{ textAlign: "center" }} style={styles}>
+    <div style={{ textAlign: "center" }}>
       <div
         style={{
           width: "70px",
@@ -368,7 +368,7 @@ function Apartment() {
         <img src={leftarrow} style={{ width: "100%", color: "green" }}></img>
       </div>
       <br></br>
-      <div style={apartstyle} className="apartdiv">
+      <div className="apartdiv">
         <h2>select the size of your apartment</h2>
         <button className="apartment apartment-1">
           Self Contain Apartment

@@ -6,9 +6,9 @@ import Scroll from "./Scroll";
 import { getDatabase, ref, onValue, query } from "firebase/database";
 import Househelp from "./Househelp";
 import Login from "../home/Login";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import { useEffect } from "react";
-import jobliststyle from "./../dashboard/joblist.css";
+import "./../dashboard/joblist.css";
 
 class Cdashboard extends React.Component {
   constructor() {
@@ -101,7 +101,7 @@ const Users = ({ index, buttondata }) => {
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>State: Worker</h2>
         <button

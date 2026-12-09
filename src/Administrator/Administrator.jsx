@@ -1,7 +1,7 @@
 import React from "react";
 import Header from "../Header";
 import "./adminstrator.css";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import {
   Fulltime_Request,
   Users,
@@ -43,6 +43,11 @@ const getformdata2 = (e) => {
 };
 
 class LoginA extends React.Component {
+  constructor(props) {
+    super(props);
+    this.nodeRef = React.createRef();
+  }
+
   componentDidMount() {
     var span = document.querySelector(".spnn").addEventListener("click", () => {
       // renderSignup();
@@ -56,10 +61,11 @@ class LoginA extends React.Component {
     return (
       <div className="div">
         <CSSTransition
+          nodeRef={this.nodeRef}
           timeout={500}
           transitionname="carousel"
           transitionappear="true">
-          <div>
+          <div ref={this.nodeRef}>
             <h1 style={{ textAlign: "center" }}>Login</h1>
             <form name="Login">
               <p>Email</p>

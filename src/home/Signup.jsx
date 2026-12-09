@@ -1,11 +1,10 @@
 import { initializeApp } from "firebase/app";
-import { react } from "@babel/types";
 import { getDatabase, ref, push, onValue } from "firebase/database";
-import signcss from "./signup.css";
+import "./signup.css";
 import Header from "../Header";
 import React, { useEffect } from "react";
 import Login from "./Login";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import verified from "../imgs/check.png";
 import { Guarantordetails } from "../request/Request";
 import { useFlutterwave } from "flutterwave-react-v3";
@@ -74,10 +73,10 @@ function Signup() {
           };
 
           emailjs.send(
-            process.env.REACT_APP_SERVICE_ID2,
-            process.env.REACT_APP_TEMPLATE_ID2,
+            import.meta.env.REACT_APP_SERVICE_ID2,
+            import.meta.env.REACT_APP_TEMPLATE_ID2,
             templateParams,
-            process.env.REACT_APP_USER_ID2
+            import.meta.env.REACT_APP_USER_ID2
           );
           console.log("email");
           console.log(firstname, lastname);
@@ -212,7 +211,7 @@ function Signup() {
   });
 
   return (
-    <div className="div" style={signcss}>
+    <div className="div">
       <form style={{}}>
         <div id="signupform">
           <h1> Sign up</h1>

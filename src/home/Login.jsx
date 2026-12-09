@@ -2,7 +2,7 @@
 import { getDatabase, ref, push, onValue, set } from "firebase/database";
 import Header from "../Header";
 import React from "react";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import {Signup} from "./Signup";
 import Home from "./Home";
 import "./login.css";
@@ -103,6 +103,11 @@ const getDatabasedatausers = (email, password) => {
 var submit2 = document.querySelector("#sumbit_button_l");
 
 class Login extends React.Component {
+  constructor(props) {
+    super(props);
+    this.nodeRef = React.createRef();
+  }
+
   componentDidMount() {
     var span = document.querySelector(".spnn").addEventListener("click", () => {
       renderSignup();
@@ -116,11 +121,12 @@ class Login extends React.Component {
     return (
       <div className="div">
         <CSSTransition
+          nodeRef={this.nodeRef}
           timeout={500}
           transitionname="carousel"
           transitionappear="true"
         >
-          <div>
+          <div ref={this.nodeRef}>
             <h1 style={{ textAlign: "center" }}>Login</h1>
             <form name="Login">
               <p>Email</p>

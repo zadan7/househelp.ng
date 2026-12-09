@@ -1,9 +1,9 @@
 import React from "react";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import Header from "../Header";
 import leftarrow from "../imgs/rr_left.png";
 import { Fulltime } from "../request/Request";
-import jobliststyle from "./../dashboard/joblist.css";
+import "./../dashboard/joblist.css";
 import { useEffect } from "react";
 import { Administrator } from "./Administrator";
 
@@ -31,7 +31,7 @@ const Fulltime_Request = ({
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>State: {state}</h2>
         <button
@@ -109,7 +109,7 @@ const CApply = ({ data }) => {
         <img src={leftarrow} style={{ width: "100%", color: "green" }}></img>
       </div>
 
-      <div id="joblistdiv" style={jobliststyle}>
+      <div id="joblistdiv">
         <div
           id="cardheader"
           style={{ width: "100%", color: "green", gridTemplateColumns: "1fr" }}>
@@ -167,7 +167,7 @@ const Applied_jobs = ({ index, buttondata }) => {
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>
           Applied Jobs( {buttondata.proposalDate}){" "}
@@ -240,7 +240,7 @@ const Applied_jobs = ({ index, buttondata }) => {
 //     var appliedjobs =[]
 
 //         return(
-//             <div id="joblistdiv" style={jobliststyle} key={index}>
+//             <div id="joblistdiv" key={index}>
 //               <div id="cardheader" style={{width:"100%", color:"green"}}>
 //               <h2 style={{textAlign:"left"}}>State: {state}</h2>
 //               <button onClick={()=>{
@@ -298,7 +298,7 @@ const Guarantors = ({ index, buttondata }) => {
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>
           Guarantor State:{buttondata.gstate}
@@ -378,7 +378,7 @@ const PartimeRequest = ({ buttondata, index }) => {
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>Partime Request</h2>
         <button
@@ -458,7 +458,7 @@ const Users = ({ index, buttondata }) => {
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>State: Worker</h2>
         <button

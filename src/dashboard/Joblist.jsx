@@ -1,11 +1,11 @@
 //! please remove all unused imports in all files too many annoying console messages
 import React from "react";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import Dashboard from "./dashboard";
 import Header from "../Header";
 import leftarrow from "../imgs/rr_left.png";
 import { Fulltime } from "../request/Request";
-import jobliststyle from "./joblist.css";
+import "./joblist.css";
 import { useEffect } from "react";
 import {
   getDatabase,
@@ -54,7 +54,7 @@ const Joblist = ({
   var appliedjobs = [];
 
   return (
-    <div id="joblistdiv" style={jobliststyle} key={index}>
+    <div id="joblistdiv" key={index}>
       <div id="cardheader" style={{ width: "100%", color: "green" }}>
         <h2 style={{ textAlign: "left" }}>State: {state}</h2>
         <button
@@ -149,7 +149,7 @@ const Joblist = ({
   );
 };
 
-console.log(process.env.REACT_APP_USER_ID);
+console.log(import.meta.env.REACT_APP_USER_ID);
 
 const Apply = ({ data }) => {
   // yup validation schema
@@ -190,10 +190,10 @@ const Apply = ({ data }) => {
       } else {
         emailjs
           .send(
-            process.env.REACT_APP_SERVICE_ID,
-            process.env.REACT_APP_TEMPLATE_ID,
+            import.meta.env.REACT_APP_SERVICE_ID,
+            import.meta.env.REACT_APP_TEMPLATE_ID,
             templateParams,
-            process.env.REACT_APP_USER_ID
+            import.meta.env.REACT_APP_USER_ID
           )
           .then((res) => {
             console.log("email sent successfully" + res.status);
@@ -285,7 +285,7 @@ const Apply = ({ data }) => {
         <img src={leftarrow} style={{ width: "100%", color: "green" }}></img>
       </div>
 
-      <div id="joblistdiv" style={jobliststyle}>
+      <div id="joblistdiv">
         <div
           id="cardheader"
           style={{ width: "100%", color: "green", gridTemplateColumns: "1fr" }}>

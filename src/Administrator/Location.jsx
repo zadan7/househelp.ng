@@ -1,6 +1,5 @@
 import React from "react";
 import { useEffect } from "react";
-import { google } from "google-maps";
 import { getDatabase, ref, onValue } from "firebase/database";
 
 const initMap = () => {
@@ -29,7 +28,7 @@ const Location = () => {
 
   function findClosestSecondaryAddress(primaryAddress, secondaryAddresses) {
     // Geocode primary address using Google Maps API
-    const geocoder = new google.maps.Geocoder();
+    const geocoder = new window.google.maps.Geocoder();
     geocoder.geocode({ address: primaryAddress }, (results, status) => {
       if (status !== "OK") {
         console.error(`Geocode failed with status ${status}`);
@@ -59,7 +58,7 @@ const Location = () => {
           if (result.status === "fulfilled") {
             const secondaryLocation = result.value;
             const distance =
-              google.maps.geometry.spherical.computeDistanceBetween(
+              window.google.maps.geometry.spherical.computeDistanceBetween(
                 primaryLocation,
                 secondaryLocation
               );

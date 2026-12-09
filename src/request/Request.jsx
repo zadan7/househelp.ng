@@ -1,17 +1,16 @@
 import React from "react";
-import signcss from "../home/signup.css";
-import requestcss from "./request.css";
+import "../home/signup.css";
+import "./request.css";
 import leftarrow from "../imgs/rr_left.png";
 import verified from "../imgs/check.png";
 import Header from "../Header";
 import Home from "../home/Home";
-import reactDom from "react-dom";
+import reactDom from "../rootRenderer";
 import { useFlutterwave } from "flutterwave-react-v3";
 import { closePaymentModal } from "flutterwave-react-v3";
 import { Customer, Apartment } from "./customer_details/Customer";
 import { getDatabase, ref, push, onValue } from "firebase/database";
 import { initializeApp } from "firebase/app";
-import { render } from "@testing-library/react";
 import { useEffect } from "react";
 import { renderSignuppay } from "../home/Signup";
 import { getStorage, ref as ref2 } from "firebase/storage";
@@ -221,7 +220,7 @@ function Guarantordetails() {
   });
 
   return (
-    <div className="div" style={signcss}>
+    <div className="div">
       <form style={{}}>
         <div id="gsignupform">
           <h2>Guarantor Personal Information </h2>

@@ -5,7 +5,7 @@ import {
   Administrator,
   Donate,
   LoginA,
-} from "./Administrator/Administrator.js";
+} from "./Administrator/Administrator.jsx";
 import {
   BrowserRouter as Router,
   Switch,
@@ -18,7 +18,7 @@ import house from "./imgs/househelp1.png";
 import Header from "./Header";
 import { FullPaymentPage } from "./request/Request";
 import { PaymentPage } from "./request/customer_details/Customer";
-import Home from "./home/Home.js";
+import Home from "./home/Home.jsx";
 // import { GuarantorDetails ,Signup } from './home/Signup';
 import { Signup, SignupPaymentPage } from "./home/Signup";
 import Dashboard from "./dashboard/dashboard";
@@ -30,7 +30,6 @@ import {
   Partime,
   FullPaymentComplete,
   Guarantordetails,
-  HelpRegistrationPayment,
 } from "./request/Request";
 import Location from "./Administrator/Location";
 import { getDatabase, ref, push, onValue } from "firebase/database";
