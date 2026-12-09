@@ -1,55 +1,33 @@
-label{
-    padding: 8px;
-    color:  black;
-    text-align: center;
+.submit19 {
     display: block;
+    width: min(100%, 260px);
+    margin: 18px auto 0;
 }
 
-.submit19{
-    border-radius: 25px;
-    color: white;
-    background: green;
-    margin-top: 1em;
-}
-.partpaymentdiv{
-    padding: 15px;
-    width: 90%;
-    height: auto;
-    border: 1px solid green;
-    margin-top: 2em;
-    margin-left: auto;
-    margin-right: auto;
-    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-    text-align: center;
-}
-#div43{
-    display: none;
-    width: 90%;
-    border: 1px solid green;
-    margin-left: auto;
-    margin-right: auto;
-    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-    padding: 15px;
+.partpaymentdiv,
+#div43 {
+    width: min(760px, calc(100% - 32px));
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid var(--ui-border);
+    border-radius: 10px;
+    background: var(--ui-surface);
+    box-shadow: var(--ui-shadow);
 }
 
-@media (min-width: 768px) {
-    .partpaymentdiv{
-        padding: 15px;
-        width: 500px;
-        height: auto;
-        border: 1px solid green;
-        margin-top: 0px;
-        margin-left: auto;
-        margin-right: auto;
-        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-        text-align: center;
-    }
-    #div43{
-        width: 500px;
-        padding: 15px;
-        border: 1px solid green;
-        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-        margin-left: auto;
-        margin-right: auto;
+.partpaymentdiv {
+    text-align: left;
+}
+
+.partpaymentdiv p {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--ui-border);
+}
+
+@media (max-width: 600px) {
+    .partpaymentdiv,
+    #div43 {
+        width: calc(100% - 24px);
+        padding: 18px;
     }
 }

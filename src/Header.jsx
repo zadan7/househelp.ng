@@ -1,7 +1,8 @@
 import React from "react";
 import "./header.css";
 
-const androidApk = "/application-df3c73b0-b6ef-485c-9626-795b48f8a7f3.apk";
+const androidApk =
+  "https://expo.dev/artifacts/eas/qYgC-PRM0w8WLm4tpCNb7zRvp6IDUGDx4ewFtmNRkSc.apk";
 
 function Header() {
   return (

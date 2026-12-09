@@ -1,11 +1,54 @@
-.pd{
-    color: #333;
-    font-size: 15px;
-    border-bottom: 2px solid black !important;
-    padding: 5px;
+.pd {
+    margin: 0;
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--ui-border);
+    color: #415047;
+    font-size: 14px;
 }
-h3{
-    color: green;
-    font:uppercase;
-    margin:8px ;
+
+.pd:last-child {
+    border-bottom: 0;
+}
+
+#available_jobs {
+    width: min(1120px, calc(100% - 32px));
+    margin: 35px auto;
+}
+
+#available_jobs > h2,
+#available_jobs > h3 {
+    margin: 0 0 20px;
+    color: var(--ui-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+#logout {
+    width: fit-content;
+    margin: 12px 24px 12px auto;
+    padding: 8px 13px;
+    border: 1px solid var(--ui-border);
+    border-radius: 5px;
+    color: var(--ui-green);
+    background: var(--ui-surface);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#logout:hover {
+    border-color: var(--ui-green);
+}
+
+@media (max-width: 600px) {
+    #available_jobs {
+        width: calc(100% - 24px);
+        margin: 25px auto;
+    }
+
+    #available_jobs > h2,
+    #available_jobs > h3 {
+        font-size: 24px;
+    }
 }

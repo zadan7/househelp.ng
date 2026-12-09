@@ -3,12 +3,14 @@
     font-size: 15px;
     border-bottom: 2px solid black !important;
     padding: 5px;
+.pd {
+    margin: 0;
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--ui-border);
+    color: #415047;
+    font-size: 14px;
 }
-h3{
-    color: green;
-    font:uppercase;
-    margin:8px ;
-}
-td{
-    border: 1px solid green
+
+#joblistdiv td {
+    border-color: #e5ebe4;
 }

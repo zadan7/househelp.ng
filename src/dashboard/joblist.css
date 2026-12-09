@@ -1,61 +1,99 @@
-#joblistdiv p {
-  font-size: 10px;
-  /* display: inline-flex; */
-  flex-wrap: wrap;
-  color: black;
-}
 #joblistdiv {
-  width: 80%;
-  margin: 20px auto;
-  border: 1px solid green;
-  display: block;
-  border-radius: 25px;
-  padding-bottom: 4px;
+  width: min(960px, calc(100% - 32px));
+  margin: 18px auto;
+  border: 1px solid var(--ui-border);
+  border-radius: 9px;
+  background: var(--ui-surface);
   overflow: hidden;
-
-  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  box-shadow: 0 5px 16px rgba(24, 48, 30, 0.06);
 }
+
+#joblistdiv p {
+  color: #415047;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 #joblistdiv h2 {
-  font-size: 1em;
-  padding-left: 10px;
   margin: 0;
-  border-bottom: 1px solid green;
-
-  background-color: green;
-  color: white;
-  width: 100%;
-  /* overflow: hidden; */
-}
-#joblistdiv td {
-  font-size: 10px;
-  /* padding: 10px; */
-  font-weight: bold;
-  border: 0.5px solid lightgreen;
-}
-#joblistdiv td {
-  padding: 5px;
-  height: auto;
-}
-.job-apply-btn {
-  margin: 0;
-  padding: 0;
-  border-radius: 0;
-  border: 0px solid;
-  /* background-color: rgb(10, 172, 10); */
-}
-.job-apply-btn:hover {
-  border: 0px solid;
+  padding: 11px 15px;
+  color: var(--ui-surface);
+  font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
 }
 
-table {
-  width: 100%;
-  /* padding: 5px; */
-  height: auto;
-}
 #cardheader {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  color: var(--ui-surface) !important;
+  background: var(--ui-green);
 }
+
+#cardheader h2 {
+  padding-left: 3px;
+}
+
+#card-details {
+  overflow-x: auto;
+  padding: 8px 14px 14px;
+}
+
+#joblistdiv table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#joblistdiv td {
+  min-width: 100px;
+  padding: 9px 10px;
+  border-bottom: 1px solid #e8ede7;
+  color: #39483e;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+#joblistdiv td:first-child {
+  width: 34%;
+  color: #68766d;
+  font-weight: 700;
+}
+
+.job-apply-btn {
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 5px;
+  color: var(--ui-surface);
+  background: var(--ui-green-dark);
+  white-space: nowrap;
+}
+
+.job-apply-btn:hover {
+  border-color: var(--ui-surface);
+}
+
 #proposal-remark {
   display: none;
+}
+
+@media (max-width: 600px) {
+  #joblistdiv {
+    width: calc(100% - 20px);
+    margin: 13px auto;
+  }
+
+  #cardheader {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px;
+    padding: 7px;
+  }
+
+  #joblistdiv td {
+    padding: 8px 6px;
+    font-size: 12px;
+  }
 }

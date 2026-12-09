@@ -1,35 +1,25 @@
-.div{
-    width: 250px;
-    margin: 50px auto;
+ul {
+    margin: 0;
+    padding: 0;
 }
 
-li{
-    display: inline-flex;
+li {
     text-decoration: none;
-    flex-wrap: wrap;
-    margin: 0 auto;
+}
 
+#container {
+    width: min(780px, calc(100% - 32px));
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid var(--ui-border);
+    border-radius: 10px;
+    background: var(--ui-surface);
+    box-shadow: var(--ui-shadow);
 }
-ul{
-    display: flex;
-    width: 200px;
-    margin: 20px auto;
-    
-}
-a{
-    text-decoration: none;
-    color: black;
-}
-@media (min-width: 768px) {
-    #container{
-        padding: 15px;
-        width: 500px;
-        height: auto;
-        border: 1px solid green;
-        margin-top: 0px;
-        margin-left: auto;
-        margin-right: auto;
-        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-        text-align: center;
+
+@media (max-width: 600px) {
+    #container {
+        width: calc(100% - 24px);
+        padding: 17px;
     }
 }

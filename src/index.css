@@ -1,14 +1,198 @@
+:root {
+  --ui-ink: #17231a;
+  --ui-muted: #657269;
+  --ui-green: #174e2b;
+  --ui-green-dark: #103c23;
+  --ui-lime: #c8ec72;
+  --ui-coral: #ed7252;
+  --ui-border: #dce4da;
+  --ui-paper: #f3f6f1;
+  --ui-surface: #fffefa;
+  --ui-shadow: 0 12px 32px rgba(24, 48, 30, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--ui-paper);
+}
+
 body {
-  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  color: var(--ui-ink);
+  background: var(--ui-paper);
+  font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+input[type="submit"] {
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid var(--ui-green);
+  border-radius: 6px;
+  color: var(--ui-surface);
+  background: var(--ui-green);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  border-color: var(--ui-green-dark);
+  background: var(--ui-green-dark);
+}
+
+button:active,
+input[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+button:disabled,
+input[type="submit"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+select,
+textarea {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd6cc;
+  border-radius: 6px;
+  color: var(--ui-ink);
+  background: var(--ui-surface);
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):focus,
+select:focus,
+textarea:focus {
+  border-color: var(--ui-green);
+  box-shadow: 0 0 0 3px rgba(23, 78, 43, 0.13);
+}
+
+input[type="file"] {
+  min-height: auto;
+  padding: 9px;
+  background: #f8faf6;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+label {
+  color: #435248;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--ui-coral);
+  outline-offset: 3px;
+}
+
+.div {
+  width: min(760px, calc(100% - 32px));
+  margin: 38px auto;
+}
+
+.div > form,
+.div form {
+  width: 100%;
+  margin: 0;
+  padding: 30px;
+  border: 1px solid var(--ui-border);
+  border-radius: 10px;
+  background: var(--ui-surface);
+  box-shadow: var(--ui-shadow);
+  text-align: left;
+}
+
+.div h1,
+.div h2 {
+  color: var(--ui-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  text-align: left;
+}
+
+.div h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.div h2 {
+  margin: 0 0 18px;
+  padding: 0;
+  font-size: 21px;
+}
+
+.div form p {
+  margin: 17px 0 6px;
+  color: #435248;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.div form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+.div form select,
+.div form textarea {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
+}
+
+.div form input[type="file"] {
+  min-height: auto;
+}
+
+@media (max-width: 600px) {
+  .div {
+    width: calc(100% - 24px);
+    margin: 24px auto;
+  }
+
+  .div > form,
+  .div form {
+    padding: 21px 17px;
+  }
+
+  .div h1 {
+    font-size: 28px;
+  }
 }

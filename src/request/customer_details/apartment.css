@@ -1,22 +1,44 @@
-.apartdiv{
-    width: 90%;
-    margin-left: auto;
-    margin-right: auto;
-    border:1px solid green;
-    padding: 10px;
-    text-align: center
-
+.apartdiv {
+    display: grid;
+    width: min(760px, calc(100% - 32px));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid var(--ui-border);
+    border-radius: 10px;
+    background: var(--ui-surface);
+    box-shadow: var(--ui-shadow);
 }
 
-@media (min-width: 768px) {
-    .apartdiv{
-        width: 500px;
-        height: auto;
-        border: 1px solid green;
-        margin-top: 0px;
-        margin-left: auto;
-        margin-right: auto;
-        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-        text-align: center;
+.apartdiv h2 {
+    grid-column: 1 / -1;
+    margin: 0 0 10px;
+    color: var(--ui-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.apartdiv .apartment {
+    min-height: 62px;
+    border-color: var(--ui-border);
+    color: var(--ui-green);
+    background: #f8faf6;
+    text-align: left;
+}
+
+.apartdiv .apartment:hover {
+    border-color: var(--ui-green);
+    color: var(--ui-surface);
+    background: var(--ui-green);
+}
+
+@media (max-width: 600px) {
+    .apartdiv {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        padding: 18px;
     }
 }

@@ -8,20 +8,21 @@ function Home() {
     <main className="landing-page">
       <section className="landing-hero">
         <div className="landing-hero-copy">
-          <p className="landing-kicker">A hand in the home. A step forward at work.</p>
+          <p className="landing-kicker">Home support for families. Paid work for househelps.</p>
           <h1>
-            Good help makes room for <em>more.</em>
+            A little help at home can go a long way.
           </h1>
           <p className="landing-intro">
-            Househelp.ng brings households and househelps together, making it
-            easier to find support at home or take the next step toward work.
+            Find help for your home or sign up for household work. Househelps
+            may earn &#8358;100,000–&#8358;250,000 monthly completing chores.
+            Actual earnings vary by location, availability, and jobs completed.
           </p>
           <div className="landing-actions">
             <a className="landing-button landing-button-primary" href="/request">
               Find help for your home <span aria-hidden="true">&#8599;</span>
             </a>
             <a className="landing-button landing-button-secondary" href="/Signup">
-              Find househelp work
+              Earn with Househelp.ng
             </a>
           </div>
           <div className="landing-download-note">
@@ -29,11 +30,11 @@ function Home() {
               &#8595;
             </span>
             <div>
-              <strong>Take Househelp.ng with you</strong>
-              <span>Android app available as a direct download</span>
+              <strong>One app, two ways to get started</strong>
+              <span>Find household help or look for paid chores</span>
             </div>
             <a href= "https://expo.dev/artifacts/eas/qYgC-PRM0w8WLm4tpCNb7zRvp6IDUGDx4ewFtmNRkSc.apk" download>
-              Get the app
+              Download
             </a>
           </div>
         </div>
